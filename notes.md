@@ -30,3 +30,16 @@
 - To include n: range(1, n + 1)
 - Running total: start total = 0, add inside the loop, print after it
 - Lines with 4 spaces are inside the loop and repeat
+
+
+
+## Day 3 (27 Dec)
+- for: I know how many times. while: I don't know
+- while repeats as long as the condition is true
+- break stops the loop. while True needs a break
+- input() gives text. Use int() every time I ask for a number
+- "8" and 8 are not equal
+- Ctrl + C stops a program
+- count += 1 is the same as count = count + 1
+- f-string: print(f"You have {count} apples")
+- random.randint(1, 20) includes 20
