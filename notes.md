@@ -21,3 +21,12 @@
 - `git pull --rebase`: get changes from GitHub first
 
 **Hardest for me:**
+
+
+
+## Day 2: for loops
+- input() always gives a string, so use int()
+- range(1, 5) gives 1, 2, 3, 4. It stops before the last number
+- To include n: range(1, n + 1)
+- Running total: start total = 0, add inside the loop, print after it
+- Lines with 4 spaces are inside the loop and repeat
