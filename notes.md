@@ -43,3 +43,15 @@
 - count += 1 is the same as count = count + 1
 - f-string: print(f"You have {count} apples")
 - random.randint(1, 20) includes 20
+
+
+## Day 4: Functions
+- def saves the code. Calling the function runs it.
+- Parameter = name in the def line. Argument = actual value in the call.
+- print shows a value. return gives it back and ends the function.
+- No return means None comes back.
+- break ends the loop.
+- Lines that repeat must be further right than while.
+- Ask with input() first, then check with if.
+- "80" * 3 is 808080, so use int(input()) for numbers.
+- New commands: cp, cd .., code file, git add .
