@@ -37,8 +37,12 @@ def run_calculator():
             result=multiply(a,b)
             print(f"Result: {result}")
         elif choice==4:
-            result=divide(a,b)
-            print(f"Result: {result}")
+            if b==0:
+                print("Your can not divide by zero")
+            else:
+
+                result=divide(a,b)
+                print(f"Result: {result}")
         else:
             print("Wrong choice")
 
