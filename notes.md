@@ -55,3 +55,14 @@
 - Ask with input() first, then check with if.
 - "80" * 3 is 808080, so use int(input()) for numbers.
 - New commands: cp, cd .., code file, git add .
+
+## Day 5 - Lists
+- `in` checks if something is in a list: `"fish" in foods` gives True or False
+- "Fish" and "fish" are different, so use `name = name.lower()`
+- Strings have `.lower()`, lists have `.append()`
+- An empty list is `[]`. Put it before the loop
+- After a loop, the variable keeps the last item
+- `break` leaves the loop immediately. Lines below it don't run
+- print shows a value, return gives it back. No return means None
+- Git: status, add, `commit -m "message"`, push
+- F2 in VS Code renames a variable everywhere
