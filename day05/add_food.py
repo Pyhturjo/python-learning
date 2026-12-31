@@ -7,4 +7,5 @@ if name in items:
 else:
     items.append(name)
     print("Added")
+    
 print(items)
